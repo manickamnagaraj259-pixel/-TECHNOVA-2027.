@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TECHNOVA 2027 | National Level Technical Symposium</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <a href="#home" class="logo">TECHNOVA 2027</a>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <header id="home">
+    <div>
+      <h1>TECHNOVA 2027</h1>
+      <p class="sub">National Level Technical Symposium</p>
+      <p class="tag">Innovate, Create and Compete.</p>
+      <p>Date: <b>15 January 2027</b><br>Venue: <b>Rathinam Technical Campus, Coimbatore.</b></p>
+      <a href="#register" class="btn">Registration Open</a>
+      <div id="countdown">
+        <div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div>
+        <div><b id="m">0</b>Minutes</div><div><b id="s">0</b>Seconds</div>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="cube"><i>AI</i><i>&lt;/&gt;</i><i>WEB</i><i>BOT</i><i>QUIZ</i><i>27</i></div>
+    </div>
+  </header>
+
+  <!-- Events -->
+  <section id="events">
+    <h2>Events</h2>
+    <p class="hint">Select an event name to show or hide its details.</p>
+    <div class="grid">
+      <article class="card"><button class="event">Paper Presentation</button>
+        <div class="desc">Present an original technical paper with slides, followed by questions from the judges.</div></article>
+      <article class="card"><button class="event">Coding Challenge</button>
+        <div class="desc">Solve programming problems against the clock. Accuracy and speed both count.</div></article>
+      <article class="card"><button class="event">Web Design</button>
+        <div class="desc">Design and build a responsive web page on a theme announced on the spot.</div></article>
+      <article class="card"><button class="event">Technical Quiz</button>
+        <div class="desc">Answer rounds on computing, electronics and current technology.</div></article>
+      <article class="card"><button class="event">Robotics</button>
+        <div class="desc">Build and control a robot to complete an obstacle track.</div></article>
+    </div>
+  </section>
+
+  <!-- Registration -->
+  <section id="register">
+    <h2>Student Registration</h2>
+    <form id="regForm" class="card" novalidate>
+      <label for="name">Student Name</label>
+      <input id="name" type="text" autocomplete="name"><small></small>
+      <label for="regno">Register Number</label>
+      <input id="regno" type="text"><small></small>
+      <label for="email">Email ID</label>
+      <input id="email" type="email" autocomplete="email"><small></small>
+      <label for="dept">Department</label>
+      <select id="dept">
+        <option value="">Select department</option>
+        <option>MCA</option><option>MBA</option><option>Computer Science</option>
+        <option>Information Technology</option><option>Electronics</option><option>Mechanical</option>
+      </select><small></small>
+      <label for="event">Event Selection</label>
+      <select id="event">
+        <option value="">Select event</option>
+        <option>Paper Presentation</option><option>Coding Challenge</option><option>Web Design</option>
+        <option>Technical Quiz</option><option>Robotics</option>
+      </select><small></small>
+      <div class="actions">
+        <button type="submit" class="btn">Submit Registration</button>
+        <button type="reset" class="btn ghost">Reset</button>
+      </div>
+      <div id="success" role="status"></div>
+    </form>
+  </section>
+
+  <footer id="contact">
+    <h3>TECHNOVA 2027</h3>
+    <p>Rathinam Technical Campus, Coimbatore</p>
+    <p>Contact: [Coordinator name] | [Phone number] | [Email address]</p>
+    <p>© 2027 TECHNOVA. All rights reserved.</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
